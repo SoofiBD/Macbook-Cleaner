@@ -1,13 +1,8 @@
-__pycache__/
-*.pyc
-.pytest_cache/
 .DS_Store
 Icon?
-# Documentation is source-controlled; only generated render output is ignored.
-docs/generated/
-# diagnostic / runtime artifacts
+.build/
+dist/
+# Left behind by versions before 3.0
+__pycache__/
 cleanup-log.txt
 diagnose-log.txt
-scan-out.json
-scan-err.txt
-scan-debug.txt

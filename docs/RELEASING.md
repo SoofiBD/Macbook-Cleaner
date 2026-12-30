@@ -1,24 +1,41 @@
-# Release checklist
+# Releasing
 
-1. Run the complete local suite documented in `CONTRIBUTING.md` and require the
-   macOS 15 / Python 3.9, 3.10 and 3.14 CI matrix to pass.
-2. Update the canonical `VERSION` in `clean_mac.sh`. The dashboard reads this
-   value at startup, so the CLI, server banner, status API, and footer stay in
-   sync. Commit the release candidate and require CI to pass.
-3. Create and push the immutable semantic-version tag from that exact commit,
-   but do not announce the GitHub release yet. Download GitHub's generated tag
-   archive and compute its SHA-256; never reuse a checksum from a working tree,
-   local `git archive`, or a mutable branch.
-4. Update the URL and checksum in `Formula/apple-cleanup.rb` to the new tag in
-   a follow-up commit. Then run `brew audit`, `brew install --build-from-source`,
-   the Formula test, and both launch modes.
-5. Verify `--scan-json`, one `--scan-category-json` request, Preview cleanup,
-   Health, cancellation, operation history, restore, weekly enable/disable,
-   upgrade, and `--remove-user-data` on a disposable macOS account.
-6. Publish the GitHub release notes only after the Formula points to the exact
-   tag and checksum. Re-run CI on both the tag and Formula update before
-   announcing the release.
+1. Set `cleanMacVersion` in `Sources/CleanCore/Model.swift`. Everything else reads it from there.
+2. Run `CLEANMAC_REAL_TRASH=1 swift test` and `scripts/build-app.sh`, then try the app on a demo home.
+3. Push the tag, for example `v3.0.0`, and compute the SHA-256 of GitHub's archive for that tag.
+4. Update `Formula/apple-cleanup.rb`. It still describes version 2, so for 3.0 replace `depends_on`, `install`, `caveats` and `test` as well:
 
-The repository Formula may continue to point at the latest published release
-while unreleased changes are developed. Do not change its URL or checksum until
-the corresponding immutable tag exists.
+```ruby
+  depends_on xcode: ["16.0", :build]
+  depends_on macos: :sonoma
+
+  def install
+    system "scripts/build-app.sh", "--disable-sandbox"
+    prefix.install "dist/Clean Mac.app"
+    bin.install_symlink prefix/"Clean Mac.app/Contents/Helpers/cleanmac"
+  end
+
+  def caveats
+    <<~EOS
+      To add the app to your Applications folder:
+        ln -s "#{opt_prefix}/Clean Mac.app" /Applications/
+    EOS
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/cleanmac --version")
+  end
+```
+
+## Ready-made downloads
+
+A downloaded app needs an Apple Developer ID and notarization, or macOS blocks it. With a certificate installed:
+
+```bash
+SIGN_IDENTITY="Developer ID Application: …" scripts/build-app.sh
+ditto -c -k --norsrc --noextattr --keepParent "dist/Clean Mac.app" dist/CleanMac.zip
+xcrun notarytool submit dist/CleanMac.zip --keychain-profile <profile> --wait
+xcrun stapler staple "dist/Clean Mac.app"
+```
+
+Zip the app again after stapling, and publish that file.

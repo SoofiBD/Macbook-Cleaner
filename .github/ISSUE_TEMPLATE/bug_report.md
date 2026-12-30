@@ -12,7 +12,7 @@ A clear and concise description of what the bug is.
 
 ## Steps to reproduce
 
-1. Launched via (e.g. double-click `CLICK_TO_START.command` / ran `clean_mac.sh` / opened dashboard)
+1. Opened the app, or ran `cleanmac ...`
 2. Clicked / ran '...'
 3. Saw '...'
 
@@ -31,8 +31,8 @@ paste any terminal output or logs here
 ## Environment
 
 - macOS version (`sw_vers -productVersion`):
-- How you launched the tool:
-- Python version (`python3 --version`):
+- App or command line:
+- Full Disk Access allowed (yes or no):
 - Clean Mac version / commit:
 
 ## Additional context

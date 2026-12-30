@@ -1,0 +1,139 @@
+/* Main window */
+"Free up space" = "Yer aç";
+"Apps" = "Uygulamalar";
+"History" = "Geçmiş";
+"%@ free" = "%@ boş";
+"becomes" = "olacak";
+"Scanning" = "Taranıyor";
+"Scan Again" = "Yeniden Tara";
+"Drag the handle left to say how much space you want. Clean Mac ticks the least costly things first." = "Ne kadar yer istediğini söylemek için tutamağı sola sürükle. Clean Mac önce en zararsız olanları işaretler.";
+"Space to free" = "Açılacak yer";
+"Nothing to lose" = "Kaybın olmaz";
+"Apps make these again on their own. You will not notice." = "Uygulamalar bunları kendiliğinden yeniden oluşturur. Fark etmezsin.";
+"Costs a little time" = "Biraz zaman alır";
+"Downloaded or built again the next time you need it." = "Bir dahaki sefere gerektiğinde yeniden indirilir ya da derlenir.";
+"Only you can decide" = "Kararı sen ver";
+"Nothing can recreate these, so Clean Mac never picks them for you." = "Bunlar yeniden oluşturulamaz, bu yüzden Clean Mac senin yerine seçmez.";
+"Managed by other tools" = "Başka araçların yönettikleri";
+"Clean Mac does not touch these. Run the command yourself if you want the space." = "Clean Mac bunlara dokunmaz. Yer açmak istersen komutu kendin çalıştır.";
+"Copy Command" = "Komutu Kopyala";
+"Nothing worth removing" = "Silmeye değer bir şey yok";
+"Clean Mac looked everywhere it is allowed to and found nothing to clean up." = "Clean Mac izinli olduğu her yere baktı, temizlenecek bir şey bulamadı.";
+"In use now" = "Şu an kullanılıyor";
+"Quit the app that uses it, then scan again." = "Kullanan uygulamadan çık, sonra yeniden tara.";
+"Last changed" = "Son değişiklik";
+"Show in Finder" = "Finder’da Göster";
+"Never Suggest This" = "Bunu Bir Daha Önerme";
+"Nothing ticked yet" = "Henüz bir şey işaretlenmedi";
+"Clear" = "Temizle";
+"Move to Trash" = "Çöp Sepetine Taşı";
+"^[%lld item](inflect: true)" = "%lld öğe";
+"^[%lld item](inflect: true), %@" = "%lld öğe, %@";
+"^[%lld item](inflect: true) skipped" = "%lld öğe atlandı";
+
+/* After a clean-up */
+"%@ is in the Trash" = "%@ Çöp Sepeti’nde";
+"It still takes up space until you erase it." = "Silene kadar yer kaplamaya devam eder.";
+"Nothing was moved" = "Hiçbir şey taşınmadı";
+"Close" = "Kapat";
+"Keep in Trash" = "Çöp Sepetinde Bırak";
+"Undo" = "Geri Al";
+"Erase" = "Sil";
+"Erase…" = "Sil…";
+"Erase %@ for good?" = "%@ kalıcı olarak silinsin mi?";
+"This erases only the ^[%lld item](inflect: true) Clean Mac moved, not the rest of your Trash. It cannot be undone." = "Yalnızca Clean Mac’in taşıdığı %lld öğe silinir, Çöp Sepeti’nin geri kalanına dokunulmaz. Bu işlem geri alınamaz.";
+"Something went wrong" = "Bir sorun oluştu";
+
+/* Access and settings */
+"Some folders are hidden" = "Bazı klasörler gizli";
+"Allow Full Disk Access to include device backups and data that belongs to other apps." = "Cihaz yedeklerini ve başka uygulamalara ait verileri de görmek için Tam Disk Erişimi ver.";
+"Open System Settings" = "Sistem Ayarları’nı Aç";
+"Never suggest" = "Önerilmeyecekler";
+"Right-click anything in the list and choose Never Suggest This to keep it here." = "Listedeki bir öğeye sağ tıklayıp Bunu Bir Daha Önerme’yi seçersen burada görünür.";
+"Remove" = "Kaldır";
+
+/* Apps */
+"Measuring your apps" = "Uygulamaların ölçülüyor";
+"Find an app" = "Uygulama bul";
+"Opened %@" = "Son açılış: %@";
+"Uninstall…" = "Kaldır…";
+"Uninstall %@" = "%@ kaldırılsın mı?";
+"These files belong to the app. Untick anything you want to keep." = "Bu dosyalar uygulamaya ait. Kalmasını istediklerinin işaretini kaldır.";
+"Quit %@ first, then open this window again." = "Önce %@ uygulamasından çık, sonra bu pencereyi yeniden aç.";
+"Cancel" = "Vazgeç";
+
+/* History */
+"No clean-ups yet" = "Henüz temizlik yapılmadı";
+"Everything you move to the Trash is recorded here, so you can put it back." = "Çöp Sepeti’ne taşıdığın her şey buraya kaydedilir, istediğinde geri alabilirsin.";
+"Put back" = "Geri kondu";
+"Erased" = "Silindi";
+"In the Trash" = "Çöp Sepeti’nde";
+"No longer in the Trash" = "Artık Çöp Sepeti’nde değil";
+
+/* Why something was skipped */
+"This location is protected." = "Bu konum korunuyor.";
+"The path goes through a link." = "Yol bir bağlantıdan geçiyor.";
+"An app is using it right now." = "Şu an bir uygulama kullanıyor.";
+"It changed since the scan." = "Taramadan sonra değişmiş.";
+"macOS did not allow it. Check Full Disk Access, or move it to the Trash in Finder." = "macOS izin vermedi. Tam Disk Erişimi’ni kontrol et ya da Finder’dan Çöp Sepeti’ne taşı.";
+"A newer copy is already in its place, so this one stays in the Trash." = "Yerinde daha yeni bir kopya var, bu yüzden bu öğe Çöp Sepeti’nde kaldı.";
+"The item in the Trash is not the one Clean Mac moved, or macOS will not let us check. Full Disk Access may help." = "Çöp Sepeti’ndeki öğe Clean Mac’in taşıdığı öğe değil ya da macOS kontrol etmemize izin vermiyor. Tam Disk Erişimi işe yarayabilir.";
+
+/* What was found */
+"Xcode build data" = "Xcode derleme verileri";
+"Xcode rebuilds this the next time you open the project." = "Projeyi bir daha açtığında Xcode yeniden oluşturur.";
+"Simulator caches" = "Simülatör önbellekleri";
+"The simulator recreates these when it starts." = "Simülatör açılırken yeniden oluşturur.";
+"Browser caches" = "Tarayıcı önbellekleri";
+"Copies of pages you visited. Logins, history and bookmarks are stored elsewhere." = "Gezdiğin sayfaların kopyaları. Oturumların, geçmişin ve yer imlerin başka yerde durur.";
+"JavaScript packages" = "JavaScript paketleri";
+"npm, pnpm, Yarn, Bun and Deno download these again when a project needs them." = "Bir proje gerektirdiğinde npm, pnpm, Yarn, Bun ve Deno yeniden indirir.";
+"Python packages" = "Python paketleri";
+"pip, uv and Poetry download these again when a project needs them." = "Bir proje gerektirdiğinde pip, uv ve Poetry yeniden indirir.";
+"Java and Kotlin packages" = "Java ve Kotlin paketleri";
+"Gradle and Ivy download these again on the next build." = "Bir sonraki derlemede Gradle ve Ivy yeniden indirir.";
+"Rust packages" = "Rust paketleri";
+"Cargo downloads these again on the next build." = "Bir sonraki derlemede Cargo yeniden indirir.";
+"Go packages" = "Go paketleri";
+"Go downloads and compiles these again on the next build." = "Bir sonraki derlemede Go yeniden indirir ve derler.";
+"Apple platform packages" = "Apple platformu paketleri";
+"Swift Package Manager, CocoaPods and Carthage download these again on the next build." = "Bir sonraki derlemede Swift Package Manager, CocoaPods ve Carthage yeniden indirir.";
+"Other packages" = "Diğer paketler";
+"Homebrew, Composer, Flutter, Bazel and Prisma download these again when needed." = "Gerektiğinde Homebrew, Composer, Flutter, Bazel ve Prisma yeniden indirir.";
+"Test browsers" = "Test tarayıcıları";
+"Playwright and Puppeteer download their browsers again before the next test run." = "Bir sonraki testten önce Playwright ve Puppeteer tarayıcılarını yeniden indirir.";
+"JetBrains indexes" = "JetBrains dizinleri";
+"The IDE indexes your projects again, which can take a few minutes." = "IDE projelerini yeniden dizinler, bu birkaç dakika sürebilir.";
+"Device debugging files" = "Cihaz hata ayıklama dosyaları";
+"Xcode copies these from your iPhone or iPad again when you connect it." = "iPhone ya da iPad’ini bağladığında Xcode yeniden kopyalar.";
+"Hugging Face downloads" = "Hugging Face indirmeleri";
+"Models and datasets download again, which can take hours. Your login stays." = "Modeller ve veri kümeleri yeniden iner, bu saatler sürebilir. Oturumun açık kalır.";
+"iPhone and iPad backups" = "iPhone ve iPad yedekleri";
+"The only copy of that device's data if you do not also use iCloud Backup." = "iCloud Yedekleme kullanmıyorsan o cihazdaki verilerin tek kopyası.";
+"App archives" = "Uygulama arşivleri";
+"Needed to read crash reports from versions you already shipped." = "Yayınladığın sürümlerin çökme raporlarını okumak için gerekir.";
+"Maven repository" = "Maven deposu";
+"Mostly downloads, but it also holds anything you installed locally with mvn install." = "Çoğu indirilmiş dosyadır, ama mvn install ile kendi yüklediklerin de buradadır.";
+"Ollama models" = "Ollama modelleri";
+"Public models can be pulled again. Models you created yourself cannot." = "Herkese açık modeller yeniden indirilebilir. Kendi oluşturdukların indirilemez.";
+"App caches" = "Uygulama önbellekleri";
+"Temporary copies that apps keep to start faster. They make new ones." = "Uygulamaların hızlı açılmak için tuttuğu geçici kopyalar. Yenilerini oluştururlar.";
+"Web app caches" = "Web uygulaması önbellekleri";
+"Temporary web files kept by apps such as Slack, Discord and VS Code." = "Slack, Discord ve VS Code gibi uygulamaların tuttuğu geçici web dosyaları.";
+"Logs" = "Günlük kayıtları";
+"Records of what apps did in the past. Only useful while you are chasing a problem." = "Uygulamaların geçmişte yaptıklarının kayıtları. Yalnızca bir sorunu araştırırken işe yarar.";
+"Data from apps you removed" = "Kaldırdığın uygulamalardan kalanlar";
+"No app on this Mac matches this folder. It may hold settings or documents from the old app." = "Bu Mac’te bu klasörle eşleşen uygulama yok. İçinde eski uygulamanın ayarları ya da belgeleri olabilir.";
+"Broken background items" = "Bozuk arka plan öğeleri";
+"macOS tries to start these, but the program they point to is gone." = "macOS bunları başlatmaya çalışıyor, ama işaret ettikleri program silinmiş.";
+"Project build folders" = "Proje derleme klasörleri";
+"Your project recreates these when you install or build again. Nothing in them is tracked by Git." = "Yeniden kurduğunda ya da derlediğinde projen bunları oluşturur. İçlerinde Git’in takip ettiği dosya yok.";
+"Installers in Downloads" = "İndirilenler’deki kurulum dosyaları";
+"Usually not needed once the app is installed." = "Uygulama kurulduktan sonra genelde gerekmez.";
+"Big files" = "Büyük dosyalar";
+"Your own files. Listed only because of their size." = "Kendi dosyaların. Yalnızca boyutları yüzünden listelendi.";
+"Docker" = "Docker";
+"Images and containers live in one disk file that only Docker can shrink. This removes unused images and keeps your volumes." = "İmajlar ve konteynerler yalnızca Docker’ın küçültebildiği tek bir disk dosyasında durur. Bu komut kullanılmayan imajları siler, birimlerini korur.";
+"Simulator devices" = "Simülatör cihazları";
+"This removes only the simulators your Xcode version can no longer run." = "Yalnızca Xcode sürümünün artık çalıştıramadığı simülatörleri siler.";
+"Clean Mac" = "Clean Mac";
