@@ -1,39 +1,7 @@
-## Description
+## What changes, and why
 
-<!-- What does this PR change, and why? -->
+## Checked
 
-## Related issue
-
-<!-- e.g. Closes #123 -->
-
-## Type of change
-
-- [ ] Bug fix
-- [ ] New feature
-- [ ] Documentation
-- [ ] Refactor / cleanup (no behavior change)
-
-## Checklist
-
-### Architecture (no-dependency / no-compiler philosophy)
-
-- [ ] Does **not** add runtime npm/pip dependencies.
-- [ ] Does **not** add a CDN link or any external network request.
-- [ ] Does **not** introduce a build step or compiler (frontend stays vanilla JS).
-
-### Testing
-
-- [ ] I ran ShellCheck on `clean_mac.sh` (`shellcheck --shell=bash clean_mac.sh`).
-- [ ] Python tests pass (`python3 -m pytest`).
-- [ ] JS tests pass (`node --test tests/*.mjs`).
-- [ ] I smoke-tested the dashboard / launcher where relevant.
-
-### Quality
-
-- [ ] The change is focused and scoped to one logical concern.
-- [ ] I added or updated tests for my change where it makes sense.
-- [ ] I updated documentation (README / CONTRIBUTING) if behavior changed.
-
-## Screenshots / notes
-
-<!-- Optional: UI screenshots, edge cases, or anything reviewers should know. -->
+- [ ] `swift test` passes
+- [ ] New places to clean have an honest cost and Turkish text
+- [ ] Interface changes include a screenshot
